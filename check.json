@@ -1,0 +1,18 @@
+{
+  "command": [
+    "node",
+    "app.mjs"
+  ],
+  "expected": {
+    "filtered": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "changedIndices": [
+      2
+    ]
+  }
+}
